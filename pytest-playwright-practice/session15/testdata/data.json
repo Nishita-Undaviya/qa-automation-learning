@@ -1,0 +1,22 @@
+[
+    {
+        "email": "vemile3171@linuzer.com",
+        "passw": "vemile3171",
+        "valid": "valid"
+    },
+    {
+        "email": "invalid@invalid.com",
+        "passw": "invaliduser",
+        "valid": "invalid"
+    },
+    {
+        "email": "abc@invalid.com",
+        "passw": "abcuser",
+        "valid": "invalid"
+    },
+    {
+        "email": " ",
+        "passw": " ",
+        "valid": "invalid"
+    }
+]
